@@ -742,6 +742,8 @@ $("reset").addEventListener("click",() => {
 updateLabels();
 </script>
 
+<footer style="text-align:center; color:#94a3b8; margin-top:24px; font-size:14px;">Copyright &copy; Omm Swarup</footer>
+
 </body>
 </html>
 """
