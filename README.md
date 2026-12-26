@@ -49,8 +49,10 @@ python app.py
 
 ## Credits
 
-- **Tammna Kumari**
-- **Saumya Pawar**
-- **Tanishi Joshi**
-- **Om Swarup**
-- **Himanshu Biswal**
+See [`credits/`](credits/README.md):
+
+- **Saumyavishwas Pawar** — Circuit Design
+- **Tamanna Kumari** — Circuit Design
+- **Tanishi Joshi** — Circuit Design
+- **Himanshu Biswal** — Frontend Design
+- **Omm Swarup** — Team Lead and Integration
